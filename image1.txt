@@ -1,0 +1,12 @@
+=== IMAGE TASK ===
+Kind: chapter
+Chapter Number: 1
+Chapter Title: Introduction to Italian Cooking
+Prompt: Illustration for cookbook chapter titled 'Introduction to Italian Cooking' showing fresh Mediterranean ingredients like olive oil, basil, tomatoes, garlic, and a rustic wooden cutting board. Highlight principles of authentic Italian cookery with warm natural light, editorial food photography look, minimal props, clean background. Centered hero subject; safe margins for print; no text overlay.
+Negative Prompt: text, watermark, logo, gore, nsfw, extra fingers, deformed utensils, low-res, oversharpened, busy clutter
+Size: 1024x1024
+Aspect Ratio: 1:1
+Style Notes: soft natural light; neutral palette with warm accents; shallow DOF
+Seed Hint:-1
+Renderer Hints: sampler: DPM++ 2M, steps: 30, guidance: 6.5
+=== END TASK ===

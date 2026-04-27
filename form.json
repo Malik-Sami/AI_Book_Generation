@@ -1,0 +1,24 @@
+{
+    "title": "Italian Recipe Collection",
+    "subtitle": "Authentic Italian dishes in easy English",
+    "author": "Automation Studio",
+    "type": "recipe",
+    "target_pages": 2,
+    "trim": "6x9in",
+    "paper_color": "white",
+    "image_style": "realistic food photography",
+    "langs": [
+        "en"
+    ],
+    "markets": [
+        "US"
+    ],
+    "keywords": [
+        "italian recipes",
+        "pasta",
+        "pizza",
+        "mediterranean cooking",
+        "easy recipes"
+    ],
+    "description": "A collection of authentic Italian recipes presented in English for the US audience. Features classic dishes, simple instructions, and beautiful imagery."
+}

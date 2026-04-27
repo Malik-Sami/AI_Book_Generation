@@ -1,0 +1,12 @@
+=== IMAGE TASK ===
+Kind: chapter
+Chapter Number: 2
+Chapter Title: Classic Pasta and Sauce Recipes
+Prompt: Illustration for cookbook chapter titled 'Classic Pasta and Sauce Recipes' showing a plate of spaghetti alla carbonara garnished with cracked black pepper and grated pecorino on one side, and simple raw ingredients like pancetta, eggs, and pasta on the other; warm natural light, editorial food photography look, minimal props, clean background. Centered hero subject; safe margins for print; no text overlay.
+Negative Prompt: text, watermark, logo, gore, nsfw, extra fingers, deformed utensils, low-res, oversharpened, busy clutter
+Size: 1024x1024
+Aspect Ratio: 1:1
+Style Notes: soft natural light; neutral palette with warm highlight tones; shallow DOF
+Seed Hint:-2
+Renderer Hints: sampler: DPM++ 2M, steps: 30, guidance: 6.5
+=== END TASK ===

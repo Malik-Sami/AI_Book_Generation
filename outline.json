@@ -1,0 +1,16 @@
+{
+  "title": "Italian Recipe Collection",
+  "target_pages": 2,
+  "chapters": [
+    {
+      "title": "Introduction to Italian Cooking",
+      "pages": 1,
+      "notes": "Highlight Mediterranean cooking principles with an authentic tone"
+    },
+    {
+      "title": "Classic Pasta and Sauce Recipes",
+      "pages": 1,
+      "notes": "Showcase staple pasta dishes; 1 recipe/page; ingredients left, method right"
+    }
+  ]
+}
